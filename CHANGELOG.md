@@ -10,6 +10,10 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+### Changed
+
+- Trademark notice: Teltonika, RutOS and their logos are trademarks of their respective owner (no logo on the cover: the official site refuses automated reads)
+
 ## [0.2.1] - 2026-12-04
 
 ### Security

@@ -19,7 +19,7 @@ through the local HTTP API of the router.
 [teltasync](https://codeberg.org/dmho/teltasync) (Apache-2.0) and tested
 against a fake router only.
 
-Unofficial integration, not affiliated with Teltonika.
+Teltonika, RutOS and their logos are trademarks of their respective owner. This integration is unofficial, is not affiliated with Teltonika and is not endorsed or sponsored by it.
 
 ## Documentation
 

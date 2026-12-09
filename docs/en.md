@@ -21,7 +21,7 @@ router. Handy for a second home, a camper van or a backup connection:
 > tested against a fake router only. Tell on the Gladys forum what works and
 > what does not, with the model and the RutOS version.
 
-Unofficial integration, not affiliated with Teltonika.
+Teltonika, RutOS and their logos are trademarks of their respective owner. This integration is unofficial, is not affiliated with Teltonika and is not endorsed or sponsored by it.
 
 ## Before you start
 

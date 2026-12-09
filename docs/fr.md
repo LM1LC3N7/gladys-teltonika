@@ -25,7 +25,7 @@ une connexion de secours :
 > forum Gladys ce qui marche et ce qui ne marche pas, avec le modèle et la
 > version de RutOS.
 
-Intégration non officielle, sans lien avec Teltonika.
+Teltonika, RutOS et leurs logos sont des marques de leur titulaire. Cette intégration est non officielle, sans lien avec Teltonika ni approuvée par Teltonika.
 
 ## Avant de commencer
 

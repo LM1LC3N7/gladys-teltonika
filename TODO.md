@@ -148,6 +148,7 @@ up to date at the end of every milestone.
   Reboot button only with `allow_reboot`, `confirm: true`, and through
   `setValue` (every check of the reboot button). SDK 0.15.0 and Gladys
   > = 5.1.0 kept: both already have widgets and `confirm`.
+- Official logo (rule of Louis 2026-12-05): not found. https://teltonika-networks.com answers 403 (page blocked = unreadable), no logo. Owner not readable, so the former unread 'Teltonika Networks' is replaced by 'their respective owner'.
 
 ## Next
 

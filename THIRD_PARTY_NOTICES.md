@@ -33,8 +33,7 @@ followed, the IMEI, IMSI, ICCID, serial numbers and cell ids are never
 copied out of an answer, the reboot is never retried nor preceded by a
 login. Modem reboot, connection restart and SIM switch are not used.
 
-Teltonika and RutOS are trademarks of Teltonika Networks; this integration is
-unofficial and not affiliated with Teltonika.
+Teltonika, RutOS and their logos are trademarks of their respective owner. This integration is unofficial, is not affiliated with Teltonika and is not endorsed or sponsored by it.
 
 ## LM1LC3N7/gladys-fing
 
